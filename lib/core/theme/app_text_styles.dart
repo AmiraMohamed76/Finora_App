@@ -88,7 +88,7 @@ abstract final class AppTextStyles {
     fontSize: 32,
     fontWeight: FontWeight.w700,
     letterSpacing: -0.5,
-    color: AppColors.primary,
+    color: AppColors.forest,
   );
 
   static const TextStyle income = TextStyle(

@@ -2,27 +2,23 @@ import 'package:flutter/material.dart';
 
 abstract final class AppColors {
   // Brand colors
-  static const Color primary = Color(0xFF1E3D34);
-  static const Color secondary = Color(0xFF7A9B8F);
-  static const Color accent = Color(0xFFD4A373);
+  static const Color forest = Color(0xFF1E3D34);
+  static const Color sage = Color(0xFF7A9B8F);
+  static const Color copper = Color(0xFFD4A373);
 
   // Light theme
   static const Color background = Color(0xFFF9f6F0);
-  static const Color surface = Color(0xFFFFFFFF);
-  static const Color surfaceVariant = Color(0xFFE9DCC8);
+  static const Color cream = Color(0xFFF8F7F3);
+  static const Color sand = Color(0xFFE9DCC8);
 
-  // Dark theme
-  static const Color darkBackground = Color(0xFF101C18);
-  static const Color darkSurface = Color(0xFF1B2A25);
-  static const Color darkSurfaceVariant = Color(0xFF293C34);
+  static const dotInactive = Color(0xFFD9D6CC);
+  static const textMuted = Color(0xFF6F7F78);
 
   // Text
   static const Color textPrimary = Color(0xFF1E3D34);
   static const Color textSecondary = Color(0xFF64776F);
   static const Color textDisabled = Color(0xFF9AA7A1);
 
-  static const Color darkTextPrimary = Color(0xFFF8F7F3);
-  static const Color darkTextSecondary = Color(0xFFB7C7BF);
 
   // Transaction colors
   static const Color income = Color(0xFF278567);

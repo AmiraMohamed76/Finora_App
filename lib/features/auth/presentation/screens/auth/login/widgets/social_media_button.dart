@@ -17,7 +17,7 @@ class SocialMediaButton extends StatelessWidget {
     return OutlinedButton(
       onPressed: onPressed,
       style: OutlinedButton.styleFrom(
-        backgroundColor: AppColors.surface,
+        backgroundColor: AppColors.cream,
         padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 40),
         side: const BorderSide(color: AppColors.textFieldBorder, width: 2),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(15)),

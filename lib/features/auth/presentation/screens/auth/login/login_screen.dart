@@ -1,5 +1,5 @@
 import 'package:finora/core/theme/app_text_styles.dart';
-import 'package:finora/features/auth/presentation/shared_widgets/social_media_button.dart';
+import 'package:finora/features/auth/presentation/screens/auth/login/widgets/social_media_button.dart';
 import 'package:flutter/material.dart';
 
 class LoginScreen extends StatefulWidget {

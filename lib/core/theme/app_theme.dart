@@ -9,13 +9,13 @@ abstract final class AppTheme {
   static ThemeData get light {
     const colorScheme = ColorScheme(
       brightness: Brightness.light,
-      primary: AppColors.primary,
+      primary: AppColors.forest,
       onPrimary: AppColors.background,
-      secondary: AppColors.secondary,
+      secondary: AppColors.sage,
       onSecondary: Colors.white,
       error: AppColors.expense,
       onError: Colors.white,
-      surface: AppColors.surface,
+      surface: AppColors.cream,
       onSurface: AppColors.textPrimary,
     );
 
@@ -33,7 +33,7 @@ abstract final class AppTheme {
         titleTextStyle: AppTextStyles.headlineMedium,
       ),
       cardTheme: CardThemeData(
-        color: AppColors.surface,
+        color: AppColors.cream,
         elevation: AppDimensions.cardElevation,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
@@ -45,7 +45,7 @@ abstract final class AppTheme {
 
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: AppColors.primary,
+          backgroundColor: AppColors.forest,
           foregroundColor: Colors.white,
           minimumSize: const Size(
             double.infinity,
@@ -129,8 +129,8 @@ abstract final class AppTheme {
       ),
 
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-        backgroundColor: AppColors.surface,
-        selectedItemColor: AppColors.primary,
+        backgroundColor: AppColors.cream,
+        selectedItemColor: AppColors.forest,
         unselectedItemColor: AppColors.textSecondary,
         type: BottomNavigationBarType.fixed,
         elevation: 0,
@@ -141,11 +141,11 @@ abstract final class AppTheme {
           income: AppColors.income,
           expense: AppColors.expense,
           warning: AppColors.warning,
-          chartBackground: AppColors.surfaceVariant,
+          chartBackground: AppColors.sand,
           chartColors: [
-            AppColors.primary,
-            AppColors.secondary,
-            AppColors.accent,
+            AppColors.forest,
+            AppColors.sage,
+            AppColors.copper,
             AppColors.info,
           ],
         ),
@@ -153,119 +153,4 @@ abstract final class AppTheme {
     );
   }
 
-  static ThemeData get dark {
-    const colorScheme = ColorScheme(
-      brightness: Brightness.dark,
-      primary: AppColors.secondary,
-      onPrimary: AppColors.darkBackground,
-      secondary: AppColors.accent,
-      onSecondary: AppColors.darkBackground,
-      error: AppColors.expense,
-      onError: Colors.white,
-      surface: AppColors.darkSurface,
-      onSurface: AppColors.darkTextPrimary,
-    );
-
-    return ThemeData(
-      useMaterial3: true,
-      brightness: Brightness.dark,
-      colorScheme: colorScheme,
-      scaffoldBackgroundColor: AppColors.darkBackground,
-      fontFamily: AppTextStyles.fontFamily,
-      appBarTheme: const AppBarTheme(
-        backgroundColor: AppColors.darkBackground,
-        foregroundColor: AppColors.darkTextPrimary,
-        elevation: 0,
-        surfaceTintColor: Colors.transparent,
-        titleTextStyle: AppTextStyles.headlineMedium,
-      ),
-      cardTheme: CardThemeData(
-        color: AppColors.darkSurface,
-        elevation: 0,
-        margin: EdgeInsets.zero,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(
-            AppDimensions.radiusLarge,
-          ),
-        ),
-      ),
-      elevatedButtonTheme: ElevatedButtonThemeData(
-        style: ElevatedButton.styleFrom(
-          backgroundColor: AppColors.secondary,
-          foregroundColor: AppColors.darkBackground,
-          minimumSize: const Size(
-            double.infinity,
-            AppDimensions.buttonHeight,
-          ),
-          elevation: 0,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(
-              AppDimensions.radiusMedium,
-            ),
-          ),
-        ),
-      ),
-      inputDecorationTheme: InputDecorationTheme(
-        filled: true,
-        fillColor: AppColors.darkSurface,
-        contentPadding: const EdgeInsets.all(
-          AppDimensions.spacing16,
-        ),
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(
-            AppDimensions.radiusMedium,
-          ),
-          borderSide: const BorderSide(
-            color: AppColors.darkDivider,
-          ),
-        ),
-        enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(
-            AppDimensions.radiusMedium,
-          ),
-          borderSide: const BorderSide(
-            color: AppColors.darkDivider,
-          ),
-        ),
-        focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(
-            AppDimensions.radiusMedium,
-          ),
-          borderSide: const BorderSide(
-            color: AppColors.secondary,
-            width: 1.5,
-          ),
-        ),
-      ),
-      dividerTheme: const DividerThemeData(
-        color: AppColors.darkDivider,
-        thickness: 1,
-      ),
-      iconTheme: const IconThemeData(
-        color: AppColors.darkTextSecondary,
-        size: AppDimensions.iconSize,
-      ),
-      bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-        backgroundColor: AppColors.darkSurface,
-        selectedItemColor: AppColors.secondary,
-        unselectedItemColor: AppColors.darkTextSecondary,
-        type: BottomNavigationBarType.fixed,
-        elevation: 0,
-      ),
-      extensions: const [
-        AppThemeExtension(
-          income: Color(0xFF65C49A),
-          expense: Color(0xFFFF8178),
-          warning: Color(0xFFFFC66D),
-          chartBackground: AppColors.darkSurfaceVariant,
-          chartColors: [
-            AppColors.secondary,
-            Color(0xFF65C49A),
-            AppColors.accent,
-            AppColors.info,
-          ],
-        ),
-      ],
-    );
-  }
 }
