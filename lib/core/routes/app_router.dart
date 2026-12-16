@@ -31,7 +31,7 @@ class AppRouter {
 
       case AppRoutes.login:
         return MaterialPageRoute(
-          builder: (_) => const LoginScreen(),
+          builder: (_) => const LoginPage(),
         );
 
       case AppRoutes.signup:

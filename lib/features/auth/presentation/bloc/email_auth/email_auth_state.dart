@@ -9,6 +9,7 @@ abstract class EmailAuthState extends Equatable {
 
 class EmailAuthInitial extends EmailAuthState {}
 
+
 class EmailAuthLoading extends EmailAuthState {}
 
 class EmailAuthSuccess extends EmailAuthState {

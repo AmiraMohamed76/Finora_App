@@ -7,6 +7,8 @@ abstract class EmailAuthEvent extends Equatable {
   List<Object> get props => [];
 }
 
+class TogglePasswordVisibilityEvent extends EmailAuthEvent {}
+
 class SignUpWithEmailEvent extends EmailAuthEvent {
   final String email;
   final String password;
@@ -60,6 +62,5 @@ class UpdatePasswordEvent extends EmailAuthEvent {
 
   @override
   List<Object> get props => [password];
-
 
 }
